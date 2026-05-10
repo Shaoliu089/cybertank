@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberTank · An AI Aquarium</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="tank-wrap">
+      <canvas id="tank"></canvas>
+
+      <div class="hud">
+        <div class="stat coin"><span class="icon">●</span><span id="coins">300</span></div>
+        <div class="stat level"><span class="icon">★</span>Lv.<span id="level">1</span></div>
+        <div class="stat"><span class="icon">🐟</span><span id="fishCount">3</span></div>
+      </div>
+
+      <div class="tip">Click in the tank to drop food · Fish earn coins when they eat</div>
+
+      <div class="gacha-overlay" id="gachaOverlay">
+        <div class="gacha-card" id="gachaCard">
+          <div class="gacha-burst"></div>
+          <div class="gacha-icon" id="gachaIcon">✨</div>
+          <div class="gacha-rarity" id="gachaRarity">RARE</div>
+          <div class="gacha-name" id="gachaName">Prize</div>
+          <div class="gacha-detail" id="gachaDetail"></div>
+          <div class="gacha-hint">Applied instantly</div>
+        </div>
+      </div>
+
+      <div class="toast" id="toast"></div>
+    </div>
+
+    <div class="panel">
+      <div class="shop">
+        <button class="btn" id="btnFish">
+          <span class="label">+ Add Fish</span>
+          <span class="price" id="priceFish">● 50</span>
+        </button>
+        <button class="btn" id="btnUpgrade">
+          <span class="label">⬆ Upgrade Tank</span>
+          <span class="price" id="priceUpgrade">● 200</span>
+        </button>
+        <button class="btn" id="btnPlant">
+          <span class="label">🌿 Add Plant</span>
+          <span class="price" id="pricePlant">● 80</span>
+        </button>
+        <button class="btn" id="btnToy">
+          <span class="label">🏰 Add Toy</span>
+          <span class="price">▼ Pick</span>
+        </button>
+        <button class="btn btn-gacha" id="btnGacha">
+          <span class="label">🥚 Gacha</span>
+          <span class="price">● 150</span>
+        </button>
+      </div>
+
+      <div class="toy-picker" id="toyPicker">
+        <div class="toy-card" data-kind="arch">
+          <div class="toy-icon">🌈</div>
+          <div class="toy-name">Neon Arch</div>
+          <div class="toy-price">● 180</div>
+        </div>
+        <div class="toy-card" data-kind="castle">
+          <div class="toy-icon">🏰</div>
+          <div class="toy-name">Castle</div>
+          <div class="toy-price">● 250</div>
+        </div>
+        <div class="toy-card" data-kind="shipwreck">
+          <div class="toy-icon">🚢</div>
+          <div class="toy-name">Shipwreck</div>
+          <div class="toy-price">● 350</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
